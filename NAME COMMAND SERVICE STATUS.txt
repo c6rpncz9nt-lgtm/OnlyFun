@@ -1,0 +1,5 @@
+NAME                COMMAND                  SERVICE     STATUS
+vibely_postgres     postgres                 postgres    Up 2 minutes
+vibely_redis        redis                    redis       Up 2 minutes
+vibely_backend      npm run dev              backend     Up 1 minute
+vibely_frontend     npm run dev              frontend    Up 1 minute
